@@ -1,0 +1,35 @@
+<div class="container">
+  <h1>Day 2 Angular Tasks</h1>
+
+  <!-- Service -->
+  <div class="card">
+    <h2>Service Example</h2>
+    <p>{{ serviceMessage }}</p>
+  </div>
+
+  <!-- @Input -->
+  <div class="card">
+    <h2>@Input Example</h2>
+    <p>
+      Current username: <strong>{{ username }}</strong>
+    </p>
+    <p>Value is passed from parent component using @Input</p>
+  </div>
+
+  <!-- ViewChild -->
+  <div class="card">
+    <h2>ViewChild Example</h2>
+    <input
+      #inputBox
+      type="text"
+      placeholder="Click button to focus this input"
+    />
+    <button (click)="focusInput()">Focus Input</button>
+  </div>
+
+  <!-- Lifecycle -->
+  <div class="card">
+    <h2>Lifecycle Hooks</h2>
+    <p>Open browser console to see ngOnInit, ngOnChanges, ngAfterViewInit and ngOnDestroy logs.</p>
+  </div>
+</div>
