@@ -1,0 +1,87 @@
+<div class="container">
+  <h1>Day 1 Angular Tasks</h1>
+
+  <!-- String Interpolation -->
+  <div class="card">
+    <h2>String Interpolation</h2>
+    <p>{{ displayText }}</p>
+  </div>
+
+  <!-- Data Binding and Event Binding -->
+  <div class="card">
+    <h2>Counter Example</h2>
+
+    <p class="count">Count: {{ count }}</p>
+
+    <div class="button-group">
+      <button (click)="incrementCount()">Increment</button>
+      <button (click)="decrementCount()">Decrement</button>
+    </div>
+  </div>
+
+  <!-- Property Binding -->
+  <div class="card">
+    <h2>Property Binding</h2>
+
+    <button [disabled]="isDisabled">Disabled Button</button>
+
+    <div class="image-container">
+      <img [src]="url" alt="Angular Image" />
+    </div>
+  </div>
+
+  <!-- Event Binding -->
+  <div class="card">
+    <h2>Event Binding</h2>
+
+    <input
+      type="text"
+      placeholder="Enter your name"
+      (input)="updateMessage($event)"
+    />
+
+    <p>{{ message }}</p>
+  </div>
+
+  <!-- Passing Value from Template -->
+  <div class="card">
+    <h2>Passing Values to Methods</h2>
+
+    <input #box type="text" placeholder="Enter some text" />
+
+    <button (click)="showValue(box.value)">Send</button>
+  </div>
+
+  <!-- Two-way Data Binding -->
+  <div class="card">
+    <h2>Two-Way Data Binding</h2>
+
+    <input [(ngModel)]="name" placeholder="Type your name" />
+
+    <p>Hello, {{ name }}</p>
+  </div>
+
+  <!-- ngFor Example -->
+  <div class="card">
+    <h2>Product List using *ngFor</h2>
+
+    <ul class="product-list">
+      <li *ngFor="let product of products; let i = index">
+        <span>{{ i + 1 }}.</span>
+        <span>{{ product.name }}</span>
+        <span>₹{{ product.price }}</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ngIf Example -->
+  <div class="card">
+    <h2>*ngIf Example</h2>
+
+    <p *ngIf="showText" class="conditional-text">
+      This text is conditionally displayed.
+    </p>
+
+    <button (click)="toggleText()">Toggle Text</button>
+  </div>
+</div>
