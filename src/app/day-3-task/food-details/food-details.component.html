@@ -1,0 +1,20 @@
+<div class="container">
+  <ng-container *ngIf="foodItem; else notFound">
+    <div class="card">
+      <h2>{{ foodItem.name }}</h2>
+      <p>Price: ₹{{ foodItem.price }}</p>
+      <p>Category: {{ foodItem.category }}</p>
+      <p>Description: {{ foodItem.description }}</p>
+      <img [src]="foodItem.imageUrl" [alt]="foodItem.name" />
+
+      <p><a routerLink="/food">Back</a></p>
+    </div>
+  </ng-container>
+
+  <ng-template #notFound>
+    <div class="card">
+      <p>Food item not found.</p>
+      <a routerLink="/food">Back</a>
+    </div>
+  </ng-template>
+</div>

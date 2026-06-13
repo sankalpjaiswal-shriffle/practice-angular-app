@@ -1,10 +1,10 @@
 <h1>{{ title }}</h1>
-<app-day-1-task></app-day-1-task>
 
-<!-- Practice Day 2 Component -->
-<button (click)="toggleComponent()">Toggle Component</button>
-<app-practice-day-2
-  *ngIf="showComponent"
-  [username]="name"
-></app-practice-day-2>
-<button (click)="changeName()">Change Name</button>
+<nav>
+  <a routerLink="/">Home</a>
+  <a routerLink="/day1">Day 1 Task</a>
+  <a routerLink="/day2">Day 2 Task</a>
+  <a routerLink="/day3">Day 3 Task</a>
+</nav>
+
+<router-outlet></router-outlet>

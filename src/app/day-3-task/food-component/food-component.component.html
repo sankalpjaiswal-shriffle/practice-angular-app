@@ -1,0 +1,11 @@
+<div class="container">
+  <h1>Food List</h1>
+
+  <div class="card" *ngFor="let food of foodItems">
+    <h2>{{ food.name }}</h2>
+    <p>Price: ₹{{ food.price }}</p>
+    <p>Category: {{ food.category }}</p>
+    <img [src]="food.imageUrl" [alt]="food.name" />
+    <button [routerLink]="['/food', food.id]">Details</button>
+  </div>
+</div>
